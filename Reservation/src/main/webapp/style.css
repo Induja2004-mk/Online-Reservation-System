@@ -1,0 +1,65 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+    text-align: center;
+    padding: 50px;
+}body {
+    background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), 
+                url("images/train.jpg") center/cover no-repeat fixed;
+    font-family: Arial, sans-serif;
+    color: #fff; /* improves contrast on dark background */
+    margin: 0;
+    padding: 0;
+}
+
+/* Optional: Style your form box to stand out */
+form {
+    background-color: rgba(255, 255, 255, 0.9); /* semi-transparent */
+    color: #000;
+    padding: 20px;
+    border-radius: 10px;
+    width: 350px;
+    margin: 50px auto; /* centers the form */
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+.ind{
+	background-image:url("image/train.jpeg");
+	  background-size: cover;  /* fills the whole page */
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    font-family:sans serif;
+}
+.book{
+	width:400px;
+	height:400px;
+}
+h2 {
+    color: #333;
+}
+
+form {
+    background-color: #fff;
+    padding: 20px;
+    display: inline-block;
+    border-radius: 8px;
+    box-shadow: 0 0 10px #ccc;
+}
+
+input[type=text], input[type=password], input[type=date] {
+    width: 200px;
+    padding: 5px;
+    margin: 5px 0;
+}
+
+input[type=submit] {
+    padding: 8px 20px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 5px;
+}
+a {
+    text-decoration: none;
+    color: #007BFF;
+}
